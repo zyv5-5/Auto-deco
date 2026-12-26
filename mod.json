@@ -1,0 +1,15 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "namakamu.auto-deco",
+    "name": "Auto Deco",
+    "version": "v1.0.0",
+    "developer": "NamaKamu",
+    "description": "Dekorasi otomatis di sisi blok yang terbuka.",
+    "settings": {
+        "edge-id": { "type": "int", "name": "ID Deco Tepi", "default": 503, "min": 1, "max": 10000 },
+        "edge-offset": { "type": "int", "name": "Jarak Deco Tepi", "default": 30, "min": 0, "max": 60 },
+        "extra-id": { "type": "int", "name": "ID Deco Tambahan (0 = mati)", "default": 0, "min": 0, "max": 10000 },
+        "extra-chance": { "type": "int", "name": "Peluang Deco Tambahan (%)", "default": 25, "min": 0, "max": 100 }
+    }
+}
